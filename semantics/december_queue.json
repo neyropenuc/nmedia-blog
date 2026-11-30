@@ -1,0 +1,437 @@
+[
+  {
+    "date": "2026-12-01",
+    "action": "new",
+    "ids": [
+      "c0107"
+    ],
+    "title": "Как сделать первый ИИ-ролик: от идеи до готового видео",
+    "slug": "kak-sdelat-ii-rolik",
+    "demand_basis": "60118+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "action": "update",
+    "ids": [
+      "c0085"
+    ],
+    "title": "Видео от Деда Мороза нейросетью: именное поздравление ребёнку",
+    "slug": "video-ot-deda-moroza-neyrosetyu",
+    "demand_basis": "seasonal Dec2025 62101 head",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-03",
+    "action": "update",
+    "ids": [
+      "c0079",
+      "c0103"
+    ],
+    "title": "Новогодняя и рождественская открытка нейросетью",
+    "slug": "novogodnyaya-otkrytka-neyrosetyu",
+    "demand_basis": "seasonal fresh Christmas 3466 head",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-04",
+    "action": "update",
+    "ids": [
+      "c0048"
+    ],
+    "title": "Новогоднее видео нейросетью: идеи и производство",
+    "slug": "novogodnee-video-neyrosetyu",
+    "demand_basis": "seasonal old cluster 200000",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-05",
+    "action": "update",
+    "ids": [
+      "c0081"
+    ],
+    "title": "Новогоднее фото и аватарка нейросетью",
+    "slug": "novogodnee-foto-neyrosetyu",
+    "demand_basis": "seasonal old cluster 24266",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-06",
+    "action": "update",
+    "ids": [
+      "c0087"
+    ],
+    "title": "Новогодний рекламный ролик нейросетью",
+    "slug": "novogodniy-reklamnyy-rolik-neyrosetyu",
+    "demand_basis": "seasonal Dec2025 90897 head",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-07",
+    "action": "new",
+    "ids": [
+      "c0128"
+    ],
+    "title": "Сценарий для ИИ-видео: как написать и разбить на сцены",
+    "slug": "stsenariy-dlya-ii-video",
+    "demand_basis": "15529+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-08",
+    "action": "new",
+    "ids": [
+      "c0130"
+    ],
+    "title": "Обложка и превью для видео с помощью ИИ",
+    "slug": "ii-oblozhka-i-prevyu",
+    "demand_basis": "10000+ cleaned combined",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-09",
+    "action": "new",
+    "ids": [
+      "c0113"
+    ],
+    "title": "ИИ-тренды: какие форматы видео и фото делать сейчас",
+    "slug": "ii-trendy-video",
+    "demand_basis": "22620+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-10",
+    "action": "new",
+    "ids": [
+      "c0116"
+    ],
+    "title": "ИИ-контент для соцсетей: система производства",
+    "slug": "ii-kontent",
+    "demand_basis": "35246+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-11",
+    "action": "new",
+    "ids": [
+      "c0111",
+      "c0112"
+    ],
+    "title": "ИИ-фильм и мини-сериал: история с одним персонажем",
+    "slug": "ii-film-i-mini-serial",
+    "demand_basis": "10000+ cleaned combined",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-12",
+    "action": "new",
+    "ids": [
+      "c0042"
+    ],
+    "title": "Нейросети для анимации: картинка лицо и персонаж",
+    "slug": "neyroseti-dlya-animatsii",
+    "demand_basis": "26330+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-13",
+    "action": "new",
+    "ids": [
+      "c0129"
+    ],
+    "title": "ИИ для 3D: модели текстуры и анимация",
+    "slug": "ii-dlya-3d-modeley",
+    "demand_basis": "13722+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-14",
+    "action": "new",
+    "ids": [
+      "c0118"
+    ],
+    "title": "Grok Imagine: видео и изображения версии и ограничения",
+    "slug": "grok-imagine",
+    "demand_basis": "10000+ cleaned",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-15",
+    "action": "new",
+    "ids": [
+      "c0127",
+      "c0014",
+      "c0015"
+    ],
+    "title": "Видео из фото с музыкой: фотофильм нейросетью",
+    "slug": "video-iz-foto-s-muzykoy",
+    "demand_basis": "15006+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-16",
+    "action": "update",
+    "ids": [
+      "c0013",
+      "c0108",
+      "c0125"
+    ],
+    "title": "Лучшие нейросети для видео: бесплатно и на русском",
+    "slug": "luchshie-neyroseti-dlya-sozdaniya-video",
+    "demand_basis": "85675+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-17",
+    "action": "update",
+    "ids": [
+      "c0037",
+      "c0126"
+    ],
+    "title": "Монтаж и ИИ-редактор видео",
+    "slug": "neyroseti-dlya-montazha-video",
+    "demand_basis": "13102+ and 11123+ adjacent fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-18",
+    "action": "update",
+    "ids": [
+      "c0089",
+      "c0110"
+    ],
+    "title": "Нейросеть по описанию: картинка и видео из текста",
+    "slug": "neyroset-po-opisaniyu",
+    "demand_basis": "36675+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-19",
+    "action": "update",
+    "ids": [
+      "c0021",
+      "c0109",
+      "c0123"
+    ],
+    "title": "Обучение ИИ-видео и монтажу с нуля",
+    "slug": "kak-nauchitsya-delat-video-neyrosetyami",
+    "demand_basis": "10000+ cleaned learning cluster",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-20",
+    "action": "update",
+    "ids": [
+      "c0056",
+      "c0114"
+    ],
+    "title": "Аватар липсинк и замена лица на видео",
+    "slug": "avatar-i-lipsink-neyroset",
+    "demand_basis": "13734+ saved cluster",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-21",
+    "action": "update",
+    "ids": [
+      "c0052"
+    ],
+    "title": "Клип на песню нейросетью",
+    "slug": "kak-sdelat-klip-neyrosetyu",
+    "demand_basis": "old cluster 83509",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-22",
+    "action": "update",
+    "ids": [
+      "c0090",
+      "c0025"
+    ],
+    "title": "Перевод видео: дубляж озвучка и субтитры",
+    "slug": "perevod-video-na-russkiy-neyrosetyu",
+    "demand_basis": "old cluster 423929",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-23",
+    "action": "update",
+    "ids": [
+      "c0043",
+      "c0025"
+    ],
+    "title": "CapCut: монтаж субтитры шаблоны и ИИ",
+    "slug": "capcut-neyroset",
+    "demand_basis": "old cluster 352482",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-24",
+    "action": "update",
+    "ids": [
+      "c0001"
+    ],
+    "title": "Как сделать рекламный ролик нейросетью",
+    "slug": "kak-sdelat-reklamnyy-rolik-s-pomoshchyu-neyroseti",
+    "demand_basis": "29167+ fresh",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-25",
+    "action": "update",
+    "ids": [
+      "c0059",
+      "c0108"
+    ],
+    "title": "Бесплатные нейросети на русском без VPN",
+    "slug": "besplatnye-neyroseti-na-russkom",
+    "demand_basis": "large saved cluster",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-26",
+    "action": "update",
+    "ids": [
+      "c0066"
+    ],
+    "title": "Промпты для ИИ-видео: готовые шаблоны",
+    "slug": "promty-dlya-video",
+    "demand_basis": "old cluster 15906",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-27",
+    "action": "update",
+    "ids": [
+      "c0046"
+    ],
+    "title": "Как писать промпты для нейросетей",
+    "slug": "kak-pisat-prompty-dlya-neyrosetey",
+    "demand_basis": "large saved cluster",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-28",
+    "action": "update",
+    "ids": [
+      "c0057"
+    ],
+    "title": "Нейросети для генерации картинок",
+    "slug": "neyroset-dlya-generatsii-kartinok",
+    "demand_basis": "large saved cluster",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-29",
+    "action": "update",
+    "ids": [
+      "c0058"
+    ],
+    "title": "Нейросеть для обработки фото",
+    "slug": "neyroset-dlya-obrabotki-foto",
+    "demand_basis": "large saved cluster",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  },
+  {
+    "date": "2026-12-30",
+    "action": "update",
+    "ids": [
+      "c0055",
+      "c0097"
+    ],
+    "title": "Нейросети для музыки песен и ИИ-каверов",
+    "slug": "neyroset-dlya-muzyki-i-pesen",
+    "demand_basis": "large saved cluster",
+    "status": "pending",
+    "published_url": "",
+    "completed_at": "",
+    "note": ""
+  }
+]
