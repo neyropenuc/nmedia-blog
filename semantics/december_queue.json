@@ -8,10 +8,10 @@
     "title": "Как сделать первый ИИ-ролик: от идеи до готового видео",
     "slug": "kak-sdelat-ii-rolik",
     "demand_basis": "60118+ fresh",
-    "status": "pending",
-    "published_url": "",
-    "completed_at": "",
-    "note": "Перенесено с 2026-12-01 для ручного тестового запуска 2026-11-30 по запросу владельца."
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/kak-sdelat-ii-rolik/",
+    "completed_at": "2026-11-30T18:45:37+03:00",
+    "note": "Опубликовано 2026-11-30 при ручном тестовом запуске (перенос с 2026-12-01 по запросу владельца). Commit публикации 1ba4661, dry-run и проверки чистые, живой URL и sitemap подтверждены, IndexNow HTTP 200."
   },
   {
     "date": "2026-12-02",
