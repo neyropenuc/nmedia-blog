@@ -151,9 +151,18 @@ def utm(url, slug, content):
 
 
 def md_to_html(md):
+    from pathlib import Path
+
+    node = os.environ.get("NODE_BINARY") or shutil.which("node.exe")
+    if os.name == "nt" and not node:
+        system_node = r"C:\Program Files\nodejs\node.exe"
+        if os.path.isfile(system_node):
+            node = system_node
+    node = node or shutil.which("node") or "node"
+    marked_uri = Path(MARKED).resolve().as_uri()
     js = ("import {marked} from '%s';let s='';process.stdin.on('data',d=>s+=d)"
-          ".on('end',()=>process.stdout.write(marked.parse(s,{gfm:true})))" % MARKED)
-    r = subprocess.run(["node", "--input-type=module", "-e", js], input=md.encode(), capture_output=True, check=True)
+          ".on('end',()=>process.stdout.write(marked.parse(s,{gfm:true})))" % marked_uri)
+    r = subprocess.run([node, "--input-type=module", "-e", js], input=md.encode(), capture_output=True, check=True)
     return r.stdout.decode()
 
 
