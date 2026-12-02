@@ -22,10 +22,10 @@
     "title": "Видео от Деда Мороза нейросетью: именное поздравление ребёнку",
     "slug": "video-ot-deda-moroza-neyrosetyu",
     "demand_basis": "seasonal Dec2025 62101 head",
-    "status": "pending",
-    "published_url": "",
-    "completed_at": "",
-    "note": ""
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/video-ot-deda-moroza-neyrosetyu/",
+    "completed_at": "2026-12-02T12:59:40+03:00",
+    "note": "Обновлено 2026-12-02 по плану (c0085). Commit публикации 3ecf059, dry-run: 87 страниц, OK; собрано 82 статьи, живой URL HTTP 200, Pages: 83 страницы HTTP 200, IndexNow HTTP 200."
   },
   {
     "date": "2026-12-03",
