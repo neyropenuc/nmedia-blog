@@ -1,0 +1,47 @@
+name: Проверка и сборка статей
+on:
+  push:
+    branches: [blog-editorial]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: blog-editorial
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/blog-editorial'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      TZ: Europe/Moscow
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Установить зависимости
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Собрать сайт, проверить ссылки и мобильную вёрстку
+        run: |
+          git merge-base --is-ancestor origin/main HEAD
+          python tools/editorial.py origin/main
+      - name: Сохранить результат только в редакционной ветке
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- docs/ content/covers/
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Сборка блога после проверок"
+          gh auth setup-git
+          git push origin HEAD:refs/heads/blog-editorial
