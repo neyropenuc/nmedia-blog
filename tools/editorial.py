@@ -12,15 +12,22 @@ ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
 sys.path.insert(0, str(ROOT))
 import build
+from tools import editorial_quality
 
 
 def run(*args):
     subprocess.run(args, check=True)
 
 
-def prepare(slugs):
+def cover_changed(md, base):
+    diff = subprocess.check_output(["git", "diff", "-U0", base, "HEAD", "--", str(md)], text=True)
+    return bool(re.search(r"^[+-]cover_(image|title|kicker):", diff, re.M))
+
+
+def prepare(slugs, base):
     if not slugs:
-        print("Нет изменений статей.")
+        editorial_quality.check([], set())
+        run(sys.executable, "tools/audit_index.py")
         return
     hubs = set()
     missing = []
@@ -32,7 +39,7 @@ def prepare(slugs):
         if article.get("status") != "published":
             raise SystemExit(f"Материал не готов к выходу {slug}")
         hubs.add(build.hub_of(article))
-        if not (Path("content/covers") / (slug + ".png")).is_file():
+        if not (Path("content/covers") / (slug + ".png")).is_file() or cover_changed(md, base):
             missing.append(slug)
     if missing:
         run(sys.executable, "tools/covers.py", *missing)
@@ -43,6 +50,7 @@ def prepare(slugs):
     articles = build.build()
     if not slugs.issubset({a["slug"] for a in articles}):
         raise SystemExit("Статья не попала в сборку. Проверьте дату и часовой пояс.")
+    editorial_quality.check(articles, slugs)
     run(sys.executable, "tools/check.py", "pre", "dist")
     for filename in ("sitemap.xml", "feed.xml"):
         ET.parse(Path("dist") / filename)
@@ -64,4 +72,4 @@ if __name__ == "__main__":
     base = sys.argv[1]
     diff = subprocess.check_output(["git", "diff", "--name-only", "--no-renames", base, "HEAD", "--", "content/articles"], text=True)
     slugs = {Path(p).stem for p in diff.splitlines() if p.endswith(".md")}
-    prepare(slugs)
+    prepare(slugs, base)
