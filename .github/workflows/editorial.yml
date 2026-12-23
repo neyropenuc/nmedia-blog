@@ -12,26 +12,26 @@ concurrency:
 jobs:
   preview:
     if: github.ref == 'refs/heads/blog-editorial'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
       TZ: Europe/Moscow
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Установить зависимости
         run: |
           npm ci --ignore-scripts --no-audit --no-fund
           python -m pip install playwright==1.56.0
-          python -m playwright install --with-deps chromium
+          python -m playwright install --only-shell chromium
       - name: Собрать сайт, проверить ссылки и мобильную вёрстку
         run: |
           git merge-base --is-ancestor origin/main HEAD
