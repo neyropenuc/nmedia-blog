@@ -16,9 +16,15 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
-          fetch-depth: 2
+          fetch-depth: 0
+          sparse-checkout: |
+            /indexnow.key
+            /docs/**/index.html
+            /docs/sitemap.xml
+            /docs/*.txt
+          sparse-checkout-cone-mode: false
 
       - name: Собрать список адресов
         id: urls
@@ -32,15 +38,13 @@ jobs:
           sitemap = open("docs/sitemap.xml", encoding="utf-8").read()
           all_urls = re.findall(r"<loc>([^<]+)</loc>", sitemap)
           before = os.environ.get("BEFORE", "")
-          wf_changed = False
           urls = []
           if os.environ["EVENT"] == "push" and before and not set(before) <= {"0"}:
               try:
                   diff = subprocess.run(["git", "diff", "--name-only", before, "HEAD"],
                                         capture_output=True, text=True, check=True).stdout.split()
               except subprocess.CalledProcessError:
-                  diff = []
-              wf_changed = ".github/workflows/indexnow.yml" in diff
+                  raise SystemExit("Не удалось сравнить версии, повторите запуск")
               def real_change(f):
                   # каждая сборка меняет только ?v= у style.css: такие страницы не шлём
                   out = subprocess.run(["git", "diff", "-U0", before, "HEAD", "--", f],
@@ -53,7 +57,7 @@ jobs:
                       urls.append(f"{site}/{m.group(1)}/")
               if "docs/index.html" in diff and real_change("docs/index.html"):
                   urls.append(f"{site}/")
-          if os.environ["EVENT"] != "push" or wf_changed or not before:
+          if os.environ["EVENT"] != "push" or not before:
               urls = all_urls
           urls = [u for u in dict.fromkeys(urls) if os.path.exists("docs" + u[len(site):] + "index.html") or u == f"{site}/"]
           open("urls.txt", "w").write("\n".join(urls))
@@ -61,16 +65,36 @@ jobs:
           print("\n".join(urls))
           PY
 
-      - name: Дождаться выкладки GitHub Pages
+      - name: Проверить версии страниц и карту сайта на рабочем домене
         run: |
-          KEY=$(tr -d ' \n\r' < indexnow.key)
-          for i in $(seq 1 30); do
-            got=$(curl -fsS "https://blog.nmedia.pro/${KEY}.txt?nocache=$(date +%s)" 2>/dev/null | tr -d ' \n\r' || true)
-            if [ "$got" = "$KEY" ]; then echo "файл ключа на месте"; break; fi
-            sleep 10
-          done
-          [ "$got" = "$KEY" ] || { echo "файл ключа не открылся на сайте"; exit 1; }
-          sleep 30
+          python3 - <<'PYTHON'
+          from pathlib import Path
+          import os, time, urllib.error, urllib.request
+          site = "https://blog.nmedia.pro"
+          key = Path("indexnow.key").read_text().strip()
+          changed = Path("urls.txt").read_text().splitlines()
+          if not changed:
+              raise SystemExit(0)
+          paths = {"/sitemap.xml", f"/{key}.txt"}
+          if os.environ["GITHUB_EVENT_NAME"] == "push":
+              paths.update(url[len(site):] for url in changed)
+          pending = {path: Path("docs" + path + ("index.html" if path.endswith("/") else "")).read_bytes() for path in paths}
+          until = time.monotonic() + 300
+          while pending and time.monotonic() < until:
+              for path, want in list(pending.items()):
+                  try:
+                      url = f"{site}{path}?check={os.environ['GITHUB_SHA'][:12]}-{int(time.time())}"
+                      with urllib.request.urlopen(url, timeout=12) as res:
+                          if res.status == 200 and res.read().strip() == want.strip():
+                              del pending[path]
+                              print("HTTP 200, версия совпала", path)
+                  except OSError as exc:
+                      print(path, type(exc).__name__)
+              if pending:
+                  time.sleep(10)
+          if pending:
+              raise SystemExit("Страницы не обновились на Pages: " + ", ".join(sorted(pending)))
+          PYTHON
 
       - name: Отправить в IndexNow
         run: |
