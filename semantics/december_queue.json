@@ -37,10 +37,10 @@
     "title": "Новогодняя и рождественская открытка нейросетью",
     "slug": "novogodnyaya-otkrytka-neyrosetyu",
     "demand_basis": "seasonal fresh Christmas 3466 head",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "Выпуск 23.12.2026. Сверить Pages и IndexNow до закрытия.",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/novogodnyaya-otkrytka-neyrosetyu/",
+    "completed_at": "2026-12-23T14:22:30+03:00",
+    "note": "Добавлены рождественские сюжеты c0103, проверка надписей и печать А6. URL и дата первой публикации сохранены. Выпуск 17369569. Проверка 88 страниц пройдена, Pages и sitemap подтверждены. Яндекс HTTP 202, api.indexnow.org HTTP 200, https://github.com/neyropenuc/nmedia-blog/actions/runs/51319640597",
     "run_on": "2026-12-23"
   },
   {
@@ -97,10 +97,10 @@
     "title": "Сценарий для ИИ-видео: как написать и разбить на сцены",
     "slug": "stsenariy-dlya-ii-video",
     "demand_basis": "15529+ fresh",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "Выпуск 23.12.2026. Сверить Pages и IndexNow до закрытия.",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/stsenariy-dlya-ii-video/",
+    "completed_at": "2026-12-23T14:22:30+03:00",
+    "note": "Сценарий и раскадровка для ИИ-видео, два финала и аниматик. Входящая ссылка из c0107. Выпуск 17369569. Проверка 88 страниц пройдена, Pages и sitemap подтверждены. Яндекс HTTP 202, api.indexnow.org HTTP 200, https://github.com/neyropenuc/nmedia-blog/actions/runs/51319640597",
     "run_on": "2026-12-23"
   },
   {
