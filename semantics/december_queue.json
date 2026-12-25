@@ -67,10 +67,10 @@
     "title": "Новогоднее фото и аватарка нейросетью",
     "slug": "novogodnee-foto-neyrosetyu",
     "demand_basis": "seasonal old cluster 24266",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "Выпуск 25.12.2026. Проверить Pages и IndexNow перед завершением, повторно не публиковать.",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/novogodnee-foto-neyrosetyu/",
+    "completed_at": "2026-12-25T10:33:06+03:00",
+    "note": "Свет, замена фона по маске и зимние портреты. Сохранены URL и дата 05.11.2026. Выпуск 11f167d3. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow HTTP 200 от Яндекса и api.indexnow.org (https://github.com/neyropenuc/nmedia-blog/actions/runs/51747828992). Вебмастер 25.12 — в очереди на переобход.",
     "run_on": "2026-12-25"
   },
   {
@@ -127,10 +127,10 @@
     "title": "ИИ-тренды: какие форматы видео и фото делать сейчас",
     "slug": "ii-trendy-video",
     "demand_basis": "22620+ fresh",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "Выпуск 25.12.2026. Проверить Pages и IndexNow перед завершением, повторно не публиковать.",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/ii-trendy-video/",
+    "completed_at": "2026-12-25T10:33:06+03:00",
+    "note": "Три ИИ-тренда на примере красного зонта. Входящая ссылка из promty-dlya-video. Выпуск 11f167d3. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow HTTP 200 от Яндекса и api.indexnow.org (https://github.com/neyropenuc/nmedia-blog/actions/runs/51747828992). Вебмастер 25.12 — в очереди на переобход.",
     "run_on": "2026-12-25"
   },
   {
