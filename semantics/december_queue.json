@@ -82,10 +82,10 @@
     "title": "Новогодний рекламный ролик нейросетью",
     "slug": "novogodniy-reklamnyy-rolik-neyrosetyu",
     "demand_basis": "seasonal Dec2025 90897 head",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/novogodniy-reklamnyy-rolik-neyrosetyu/",
+    "completed_at": "2026-12-26T10:17:24+03:00",
+    "note": "Два финала рекламы билетов, поздний запуск и расчёт версий. Сохранены адрес и дата 31.10.2026. Выпуск 911cac7e. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow после повтора, Яндекс HTTP 202, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/51914119687). Вебмастер 26.12 — в очереди на переобход.",
     "run_on": "2026-12-26"
   },
   {
@@ -142,10 +142,10 @@
     "title": "ИИ-контент для соцсетей: система производства",
     "slug": "ii-kontent",
     "demand_basis": "35246+ fresh",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/ii-kontent/",
+    "completed_at": "2026-12-26T10:17:24+03:00",
+    "note": "ИИ-контент на неделю из вопросов покупателей. Ссылка из neyroseti-dlya-biznesa. Выпуск 911cac7e. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow после повтора, Яндекс HTTP 202, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/51914119687). Вебмастер 26.12 — в очереди на переобход.",
     "run_on": "2026-12-26"
   },
   {
