@@ -158,10 +158,10 @@
     "title": "ИИ-фильм и мини-сериал: история с одним персонажем",
     "slug": "ii-film-i-mini-serial",
     "demand_basis": "10000+ cleaned combined",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/ii-film-i-mini-serial/",
+    "completed_at": "2026-12-27T11:01:38+03:00",
+    "note": "c0111 и c0112 в одном URL. Непрерывность действия в 45-секундном фильме и трёх сериях. Ссылки из первого ролика и обзора моделей. Выпуск 204c1010. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 200, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52078329856). Вебмастер 27.12 — в очереди на переобход.",
     "run_on": "2026-12-27"
   },
   {
@@ -237,10 +237,10 @@
     "title": "Лучшие нейросети для видео: бесплатно и на русском",
     "slug": "luchshie-neyroseti-dlya-sozdaniya-video",
     "demand_basis": "85675+ fresh",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/luchshie-neyroseti-dlya-sozdaniya-video/",
+    "completed_at": "2026-12-27T11:01:38+03:00",
+    "note": "c0013, c0108 и c0125. Сравнение по исходникам, бесплатные режимы и русский язык. Дата 26.09.2026 сохранена. FAQ c0059 проверен, там остаётся общий выбор бесплатных сервисов. Выпуск 204c1010. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 200, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52078329856). Вебмастер 27.12 — в очереди на переобход.",
     "run_on": "2026-12-27"
   },
   {
