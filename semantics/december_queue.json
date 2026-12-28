@@ -173,10 +173,10 @@
     "title": "Нейросети для анимации: картинка лицо и персонаж",
     "slug": "neyroseti-dlya-animatsii",
     "demand_basis": "26330+ fresh",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/neyroseti-dlya-animatsii/",
+    "completed_at": "2026-12-28T11:01:02+03:00",
+    "note": "c0042. Выбор между анимацией рисунка, озвучкой и переносом жеста. Ссылки из статей про мультфильм и монтаж. Выпуск 07b3b943. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 202, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52252409856). Вебмастер 28.12 — обе статьи в очереди на переобход.",
     "run_on": "2026-12-28"
   },
   {
@@ -253,10 +253,10 @@
     "title": "Монтаж и ИИ-редактор видео",
     "slug": "neyroseti-dlya-montazha-video",
     "demand_basis": "13102+ and 11123+ adjacent fresh",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/neyroseti-dlya-montazha-video/",
+    "completed_at": "2026-12-28T11:01:02+03:00",
+    "note": "c0037 и c0126 в одном URL. Нарезка по русской речи, удаление предмета, генеративное продление и лимиты. Дата 11.11.2026 сохранена. Выпуск 07b3b943. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 202, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52252409856). Вебмастер 28.12 — обе статьи в очереди на переобход.",
     "run_on": "2026-12-28"
   },
   {
