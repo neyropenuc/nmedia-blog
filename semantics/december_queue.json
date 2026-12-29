@@ -188,10 +188,10 @@
     "title": "ИИ для 3D: модели текстуры и анимация",
     "slug": "ii-dlya-3d-modeley",
     "demand_basis": "13722+ fresh",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/ii-dlya-3d-modeley/",
+    "completed_at": "2026-12-29T10:54:57+03:00",
+    "note": "c0129. Модель по эскизу, выгрузка GLB, материалы и оборот в Blender. Ссылки из статей про интерьер и генерацию по описанию. Выпуск 70fd8e27. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 200, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52476552766). Вебмастер 29.12 — обе статьи в очереди на переобход.",
     "run_on": "2026-12-29"
   },
   {
@@ -269,10 +269,10 @@
     "title": "Нейросеть по описанию: картинка и видео из текста",
     "slug": "neyroset-po-opisaniyu",
     "demand_basis": "36675+ fresh",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/neyroset-po-opisaniyu/",
+    "completed_at": "2026-12-29T10:54:57+03:00",
+    "note": "c0089 и c0110 объединены. Сравнение генерации картинки, видео по тексту и движения по кадру. Обновлены условия бесплатного доступа. Дата 13.11.2026 сохранена. Выпуск 70fd8e27. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 200, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52476552766). Вебмастер 29.12 — обе статьи в очереди на переобход.",
     "run_on": "2026-12-29"
   },
   {
