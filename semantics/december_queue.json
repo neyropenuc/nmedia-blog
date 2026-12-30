@@ -203,10 +203,10 @@
     "title": "Grok Imagine: видео и изображения версии и ограничения",
     "slug": "grok-imagine",
     "demand_basis": "10000+ cleaned",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/grok-imagine/",
+    "completed_at": "2026-12-30T10:27:52+03:00",
+    "note": "c0118. Изображения и видео в чате, продолжение дубля через Extend, лимиты. Входящая ссылка из обзора видеомоделей. Выпуск 902c956c. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 200, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52702897057). Вебмастер 30.12 — обе статьи в очереди на переобход.",
     "run_on": "2026-12-30"
   },
   {
@@ -286,10 +286,10 @@
     "title": "Обучение ИИ-видео и монтажу с нуля",
     "slug": "kak-nauchitsya-delat-video-neyrosetyami",
     "demand_basis": "10000+ cleaned learning cluster",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/kak-nauchitsya-delat-video-neyrosetyami/",
+    "completed_at": "2026-12-30T10:27:52+03:00",
+    "note": "c0021, c0109 и c0123 объединены на прежнем URL. Практика на четыре недели, две версии приглашения, уточнены тарифы и подписки. Дата 03.10.2026 сохранена. Выпуск 902c956c. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 200, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52702897057). Вебмастер 30.12 — обе статьи в очереди на переобход.",
     "run_on": "2026-12-30"
   },
   {
