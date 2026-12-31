@@ -220,10 +220,10 @@
     "title": "Видео из фото с музыкой: фотофильм нейросетью",
     "slug": "video-iz-foto-s-muzykoy",
     "demand_basis": "15006+ fresh",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/video-iz-foto-s-muzykoy/",
+    "completed_at": "2026-12-31T10:32:19+03:00",
+    "note": "c0127. Монтаж восьми фотографий под музыку. c0014/c0015 сужены до оживления одного снимка. Две входящие ссылки, отделён клип c0052, его январское обновление остаётся в очереди. Выпуск 62c18799. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 202, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52923907499). Вебмастер 31.12 — в очереди 4 изменённых URL, включая две страницы с уточнением тем.",
     "run_on": "2026-12-31"
   },
   {
@@ -302,10 +302,10 @@
     "title": "Аватар липсинк и замена лица на видео",
     "slug": "avatar-i-lipsink-neyroset",
     "demand_basis": "13734+ saved cluster",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/avatar-i-lipsink-neyroset/",
+    "completed_at": "2026-12-31T10:32:19+03:00",
+    "note": "c0056 с поглощением c0114 на прежнем URL. Выбор технологии, замена лица, проверка жеста и согласия, исправлена квота HeyGen. Сохранена дата 18.10.2026. Выпуск 62c18799. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 202, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/52923907499). Вебмастер 31.12 — в очереди 4 изменённых URL, включая две страницы с уточнением тем.",
     "run_on": "2026-12-31"
   },
   {
