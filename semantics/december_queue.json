@@ -317,10 +317,10 @@
     "title": "Клип на песню нейросетью",
     "slug": "kak-sdelat-klip-neyrosetyu",
     "demand_basis": "old cluster 83509",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/kak-sdelat-klip-neyrosetyu/",
+    "completed_at": "2027-01-01T10:15:00+03:00",
+    "note": "c0052. Клип на свой трек, разметка движения и сборка 9:16. Дата 18.10.2026 сохранена. Отдельно от фотофильма c0127. Выпуск aeb6f8ab. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 200, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/53105364043). Вебмастер 01.01.2027 — 1 заявка в очереди, предыдущая от 31.12 обработана.",
     "run_on": "2027-01-01"
   },
   {
