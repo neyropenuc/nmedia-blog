@@ -333,10 +333,10 @@
     "title": "Перевод видео: дубляж озвучка и субтитры",
     "slug": "perevod-video-na-russkiy-neyrosetyu",
     "demand_basis": "old cluster 423929",
-    "status": "publishing",
-    "published_url": "",
-    "completed_at": "",
-    "note": "",
+    "status": "done",
+    "published_url": "https://blog.nmedia.pro/perevod-video-na-russkiy-neyrosetyu/",
+    "completed_at": "2027-01-02T10:38:03+03:00",
+    "note": "c0090 и часть c0025. Перевод видео с английского, режимы дубляжа, проверка сроков и SRT на учебном диалоге в отеле. Сохранены URL и дата 14.11.2026. Выпуск 4d7dfa16. Pages успешно, HTTP 200, canonical и sitemap проверены. IndexNow Яндекс HTTP 202, api.indexnow.org HTTP 200 (https://github.com/neyropenuc/nmedia-blog/actions/runs/53267042020). Вебмастер 02.01.2027 — 1 заявка в очереди на переобход.",
     "run_on": "2027-01-02"
   },
   {
